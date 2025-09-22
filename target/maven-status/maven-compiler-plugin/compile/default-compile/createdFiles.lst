@@ -1,0 +1,7 @@
+com\arep\taller\exception\GlobalExceptionHandler.class
+com\arep\taller\controller\PropertiesController.class
+com\arep\taller\RealPropsApplication.class
+com\arep\taller\model\Properties.class
+com\arep\taller\repository\PropertiesRepo.class
+com\arep\taller\exception\ResourceNotFoundException.class
+com\arep\taller\service\PropertiesService.class

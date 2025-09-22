@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch Spring Boot (RealProps)",
+      "request": "launch",
+      "mainClass": "com.arep.taller.RealPropsApplication",
+      "projectName": "taller-realprops",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "DB_URL": "jdbc:mysql://localhost:3306/realpropdb?useSSL=false&serverTimezone=UTC",
+        "DB_USER": "root",
+        "DB_PASS": "password"
+      }
+    },
+    {
+      "type": "java",
+      "name": "Attach to Spring Boot (remote debug)",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 5005
+    }
+  ]
+}
